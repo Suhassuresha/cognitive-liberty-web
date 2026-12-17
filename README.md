@@ -2,6 +2,8 @@
 
 A responsive static browser version of Cognitive Liberty built with plain HTML, CSS, and JavaScript. It has no build step, package dependencies, analytics, or external font requests.
 
+**Live site:** [Cognitive Liberty](https://cognitive-liberty-web.vercel.app/)
+
 ## Features
 
 - Mindful session timer with a live countdown and optional end notification.
