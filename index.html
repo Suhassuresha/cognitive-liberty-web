@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf9f6">
+  <meta name="description" content="Cognitive Liberty — reclaim your sovereign attention with mindful goals, reflection, and intentional pauses.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Cognitive Liberty">
+  <meta property="og:description" content="Your attention. Your future. Your choice.">
+  <meta name="twitter:card" content="summary">
+  <title>Cognitive Liberty</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a href="#home" class="brand" aria-label="Cognitive Liberty home"><span class="brand-mark"><i></i><i></i><i></i><b></b></span><span>Cognitive <strong>Liberty</strong></span></a>
+      <div class="topbar-note"><span class="privacy-dot"></span> Your reflections stay on this device</div>
+      <button class="icon-button mobile-settings" data-tab="settings" aria-label="Open settings">⚙</button>
+    </header>
+    <main id="main-content"></main>
+    <nav class="tabbar" aria-label="Main navigation">
+      <button class="tab active" data-tab="home"><span>☼</span><small>Focus</small></button>
+      <button class="tab" data-tab="journey"><span>⌁</span><small>Journey</small></button>
+      <button class="tab" data-tab="journal"><span>▤</span><small>Journal</small></button>
+      <button class="tab" data-tab="settings"><span>☷</span><small>Rules</small></button>
+    </nav>
+  </div>
+  <dialog id="modal"></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
