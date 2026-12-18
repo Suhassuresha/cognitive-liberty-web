@@ -1,29 +1,38 @@
-# Cognitive Liberty web app
+# Cognitive Liberty
 
-A responsive static browser version of Cognitive Liberty built with plain HTML, CSS, and JavaScript. It has no build step, package dependencies, analytics, or external font requests.
+A mindful-use project with two experiences: a static web app and a native SwiftUI iPhone app. The web app provides a personal session timer, reflection tools, and preferences for setting boundaries.
 
-**Live site:** [Cognitive Liberty](https://cognitive-liberty-web.vercel.app/)
+**Live web app:** [cognitive-liberty-web.vercel.app](https://cognitive-liberty-web.vercel.app/)
 
-## Features
+## Web app
 
-- Mindful session timer with a live countdown and optional end notification.
-- Goals, intentions, journal entries, and reflection metrics.
-- App limit preferences that help set personal boundaries; a web page cannot detect or block other apps.
+- Run a mindful-use session timer and optionally receive an end notification.
+- Keep goals, intentions, journal entries, and reflection metrics in the browser.
+- Set personal app-limit preferences as reminders for your own boundaries.
+- Use the responsive interface on desktop or mobile browsers.
 
-## Privacy
+### Privacy and browser limits
 
-Goals, journal entries, and preferences stay in this browser’s local storage. Timer sessions stay in page memory only: they are never saved or included in exports, and they end when the page is closed or reloaded. Browser notifications are optional and require permission. An end notification requires the page to remain open; the browser may show it while the tab is in the background.
+- Goals, journal entries, and preferences are stored in that browser's local storage.
+- Timer sessions exist only in page memory. They are not saved or included in exports and end when the page closes or reloads.
+- Browser notifications are optional and require permission. For the end notification to arrive, the page must remain open; the browser may display it while the tab is in the background.
+- A website cannot inspect or block other apps. The web limit settings are personal planning tools, not device-enforced controls.
 
-## Deploy
+## Run or deploy the web app
 
-### Vercel
+The web app uses plain HTML, CSS, and JavaScript, with no build step or package installation:
 
-Import this repository into Vercel. Choose the **Other** framework preset, leave the build command blank, and serve the repository root.
+```bash
+git clone https://github.com/Suhassuresha/cognitive-liberty-web.git
+cd cognitive-liberty-web
+```
 
-### GitHub Pages
+Open `index.html` in a browser, or serve the repository root with a static web server. To deploy on Vercel, import this repository, choose the **Other** framework preset, leave the build command blank, and serve the repository root. GitHub Pages can also serve the root directory from the `main` branch.
 
-Open **Settings → Pages**, select **Deploy from a branch**, choose `main` and the root folder (`/`), then save.
+## Native iPhone app
 
-## Related iPhone app
+The SwiftUI source and Xcode project are in [`ios/`](ios/). Open the project in Xcode, select an iPhone simulator or connected device, configure your Apple development team under **Signing & Capabilities**, and run it. The project targets iOS 17 or later.
 
-The native SwiftUI iPhone source and Xcode project are included in [`ios/`](ios/). iOS Shortcuts app check-ins are available only in the native app. Local Xcode installs require Developer Mode on iOS 16 and later. With a free Personal Team, the development provisioning profile expires after 7 days; rebuild and reinstall from Xcode when it expires.
+The native app supports iOS Shortcuts app-open automations using `cognitiveliberty://checkin?app=<app_name>`. Shortcuts check-ins and app handoff are native iPhone features; they do not run on the website.
+
+For local installation on iOS 16 or later, enable Developer Mode. A free Apple Personal Team development provisioning profile expires after seven days; rebuild and reinstall the app from Xcode when it expires.
